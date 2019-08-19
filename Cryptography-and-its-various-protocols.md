@@ -8,6 +8,8 @@ TLS uses both Diffie-Helman key exchange and other things symmetric cryptography
 
 ---
 
+### History
+
 > **NOTE:** Whatever I am mentioning below, is paraphrased from [The Code Book](https://en.wikipedia.org/wiki/The_Code_Book) by [Simon Singh](https://en.wikipedia.org/wiki/Simon_Singh)
 
 **Diffie-Hellman key exchange** algorithm was first thought of as a way to exchange secret keys between **Alice** and **Bob** without **Eve** eavesdropping on the conversation. However, the term symmetric-asymmetric encryption was coined after that.
