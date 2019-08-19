@@ -16,4 +16,6 @@ The problem with **Diffie-Hellman** was, if either **Alice** or **Bob** were off
 
 To solve this problem, **Diffie** came up with **asymmetric cryptographic algorithm**. In a regular old school communication a single secret key would be used to both encrypt and decrypt. However, with **asymmetric** encryption, Diffie thought of 2 keys -- public - which would be available to everybody and - private - which would be only available to the user. This **public** key is shared with everyone who wants to communicate with the user. They encrypt with users' **public** key and only that user would be able to decrypt it using his or her own **private** key.
 
+(This solved the E-Mail problem, because Bob could encrypt an email with Alice's public key and send it to Alice. Since only Alice has her private key, only she can open it.)
+
 However, the trio of Diffie, Hellman and Merkle weren't able to come up with the functions needed for asymmetric encryption. A new trio Ronald Rivest, Adi Shamir and Leonard Adleman were the ones who came up with these oneway functions. The algorithm thus developed was called - RSA.
