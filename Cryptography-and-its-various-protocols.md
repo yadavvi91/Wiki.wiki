@@ -19,3 +19,8 @@ To solve this problem, **Diffie** came up with **asymmetric cryptographic algori
 (This solved the E-Mail problem, because Bob could encrypt an email with Alice's public key and send it to Alice. Since only Alice has her private key, only she can open it.)
 
 However, the trio of Diffie, Hellman and Merkle weren't able to come up with the functions needed for asymmetric encryption. A new trio Ronald Rivest, Adi Shamir and Leonard Adleman were the ones who came up with these oneway functions. The algorithm thus developed was called - RSA.
+
+(**NOTE:** Public Key cryptography was independently developed by British Intelligence agency GCHQ, however, this wasn't made public till 1997)
+
+---
+
