@@ -1,2 +1,5 @@
 * Cryptography, protocols and history
-** History
+    * History
+    * Algorithms
+    * SSH suite
+    * PGP suite
