@@ -24,3 +24,7 @@ However, the trio of Diffie, Hellman and Merkle weren't able to come up with the
 
 ---
 
+PGP is its own world, SSH is used for remote sessions and OpenSSL is used for TLS/SSL encryption i.e. HTTPS for websites.
+
+---
+
