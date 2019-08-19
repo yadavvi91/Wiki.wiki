@@ -28,3 +28,9 @@ PGP is its own world, SSH is used for remote sessions and OpenSSL is used for TL
 
 ---
 
+There are two different ways in which the public keys are available - [Public Key Infrastructure (PKI)](https://en.wikipedia.org/wiki/Public_key_infrastructure)) and [Web of Trust](https://en.wikipedia.org/wiki/Web_of_trust).
+
+TLS uses PKI, whereas keys for PGP use Web of Trust.
+
+---
+
