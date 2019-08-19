@@ -1,5 +1,5 @@
 * Cryptography, protocols and history
-    * History
+    * [History](#history)
     * Algorithms
     * SSH suite
     * PGP suite
