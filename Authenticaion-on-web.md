@@ -34,3 +34,9 @@ Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3
 ```
 
 ---
+
+Mobile API security - 
+https://stormpath.com/blog/the-ultimate-guide-to-mobile-api-security
+https://developer.okta.com/books/api-security/
+
+---
