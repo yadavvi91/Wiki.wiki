@@ -23,3 +23,9 @@ WSGI is a **Python standard** described in detail in [PEP 3333](https://www.pyth
 ### CGI, WSGI etc. etc.
 
 [How Python (or any language) web frameworks, WSGI and CGI fit together](https://stackoverflow.com/a/520194)
+
+---
+
+### Servlets vs CGI vs ASP
+
+https://way2java.com/servlets/java-made-clear-15-advantages-of-servlets-over-cgi-and-asp/
