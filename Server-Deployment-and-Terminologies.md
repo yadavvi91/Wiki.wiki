@@ -29,3 +29,29 @@ WSGI is a **Python standard** described in detail in [PEP 3333](https://www.pyth
 ### Servlets vs CGI vs ASP
 
 https://way2java.com/servlets/java-made-clear-15-advantages-of-servlets-over-cgi-and-asp/
+
+---
+
+### Difference between Apache httpd and Apache Tomcat
+
+[StackOverflow - Difference between the Apache HTTP Server and Apache Tomcat?](https://stackoverflow.com/a/30645)
+
+[What is Tomcat? Is it a Web Server? What can Tomcat do? How is it different than Apache Web Server?](http://web.archive.org/web/20150308063943/http://www.tugay.biz/2014/11/what-is-tomcat-is-it-web-server-what.html)
+
+[StackOverflow - Is Apache Tomcat built on Apache Web Server platform?](https://stackoverflow.com/a/582173)
+
+---
+
+### Running Apache httpd/Nginx as a proxy for Apache Tomcat
+
+[How to set up Apache webserver proxy in front of Apache Tomcat on Red Hat Linux](https://linuxconfig.org/how-to-set-up-apache-webserver-proxy-in-front-of-apache-tomcat-on-red-hat-linux)
+
+[How To Configure Nginx as a Reverse Proxy for Apache Tomcat Server](http://yallalabs.com/linux/how-to-configure-nginx-as-a-reverse-proxy-for-apache-tomcat-server/)
+
+---
+
+### Proxy and Reverse Proxy
+
+https://httpd.apache.org/docs/current/mod/mod_proxy.html
+
+Forward Proxies and Reverse Proxies/Gateways
