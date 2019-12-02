@@ -6,3 +6,5 @@ Welcome to the Wiki wiki!
 
 [[AWS|AWS]]
  * [[AWS Lecture 1|AWS-Lecture-1]]
+
+[[Server Deployment and Terminologies|Server-Deployment-and-Terminologies]]
