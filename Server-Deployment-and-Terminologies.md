@@ -19,3 +19,7 @@ WSGI is the Web Server Gateway Interface. It is a specification that describes h
 WSGI is a **Python standard** described in detail in [PEP 3333](https://www.python.org/dev/peps/pep-3333/).
 
 ---
+
+### CGI, WSGI etc. etc.
+
+[How Python (or any language) web frameworks, WSGI and CGI fit together](https://stackoverflow.com/a/520194)
