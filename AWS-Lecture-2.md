@@ -17,13 +17,13 @@ Auto assign Public IP - gives a public IP to our instance. Without this we canno
 
 Placement group - Different instances in different machine (spread), different instances in same machine (cluster).
 
-Capacity Reservation - Normal EC2 instances we want to reserve for some time. We will get some discount. some thing like a flipkart which needs some instances for a week or two during sale. They don't need dedicated rack/server (i.e. hardware), just the EC2 instances.
+Capacity Reservation - Normal EC2 instances we want to reserve for some time. We will get some discount. For e.g. some thing like a Flipkart which needs some instances for a week or two during sale. They don't need dedicated rack/server (i.e. hardware), just the EC2 instances.
 
 Shutdown behaviour - "Terminate" on shutdown or just "Stop" on shutdown.
 
 IAM Role - for e.g. S3 permissions to access EC2 and vice-versa
 
-Enabling termination protection - Terminate button will get disabled.
+Enabling termination protection - Terminate button will get disabled. (Not exactly. The termination button has to be enabled before we can terminate an instance)
 
 Monitoring - Basic is available, advanced costs you.
 
@@ -43,4 +43,4 @@ Delete on Termination - This will delete the harddisk(EBS) when the EC2 instance
 
 ---
 
-The harddisk is only EBS (i.e. the software that we install is also in EBS). So theorectically, if we have not done "Delete on Termination" for EBS, even though our EC2 instance is down, EBS can still be recovered.
+The harddisk is only EBS (i.e. the software that we install is also in EBS). So theorectically, if we have not done "Delete on Termination" for EBS, even though our EC2 instance is down, EBS can still be recovered. **NOTE:** Even if we do a "Delete on Termination" (???) there are Rest APIs using which we can get data from the EBS even when the instance is terminated.
