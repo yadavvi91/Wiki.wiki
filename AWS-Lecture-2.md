@@ -33,7 +33,7 @@ Elastic Inference - More RAM + performance
 
 T2/T3 unlimited - More sizing for e.g. T2 micro etc.
 
-Userdata - Some script to run over here (you as in the user gives this, not AWS). This runs only once, when the server is instantiated. There can be things like installing `httpd` server.
+Userdata - Some script to run over here (you as in the user gives this, not AWS). This runs only once, when the server is instantiated. There can be things like installing `httpd` server. **NOTE:** If there are more than 1 instance, these scripts would be run on every instance.
 
 ---
 
