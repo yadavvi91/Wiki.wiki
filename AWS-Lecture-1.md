@@ -44,11 +44,11 @@ Steps for bringing up an instance -
 1. OS (AMI)
 2. Instance Type (RAM/CPU/Storage etc. etc.)
 3. Configure Instance Details (free tier 10 instances)
-1. NOTE: without network we cannot access our instance.
-2. Sub-Network -> 65536 is allocated in the network.
-3. We cannot directly use the network, we should divide it into sub-nets.
-4. Default 1 network
-5. Default 2 sub-networks (equal to the number of datacenters in the zone)
+  1. NOTE: without network we cannot access our instance.
+  2. Sub-Network -> 65536 is allocated in the network.
+  3. We cannot directly use the network, we should divide it into sub-nets.
+  4. Default 1 network
+  5. Default 2 sub-networks (equal to the number of datacenters in the zone)
 4. Storage - Use only 8GB (only 30GB total is available).
 5. Tags
 6. Security Group - by default open port 22 for SSH in Linux, and RDP port (3389) for Windows.
