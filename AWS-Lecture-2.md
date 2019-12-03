@@ -33,4 +33,14 @@ Elastic Inference - More RAM + performance
 
 T2/T3 unlimited - More sizing for e.g. T2 micro etc.
 
-Userdata - Some script to run over here (you as in the user gives this, not AWS)
+Userdata - Some script to run over here (you as in the user gives this, not AWS). This runs only once, when the server is instantiated. There can be things like installing `httpd` server.
+
+---
+
+### Add Storage 
+
+Delete on Termination - This will delete the harddisk(EBS) when the EC2 instance is terminated.
+
+---
+
+The harddisk is only EBS (i.e. the software that we install is also in EBS). So theorectically, if we have not done "Delete on Termination" for EBS, even though our EC2 instance is down, EBS can still be recovered.
