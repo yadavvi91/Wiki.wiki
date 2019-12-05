@@ -12,4 +12,6 @@ To connect, we have to provide the same private key that we used while creating 
 
 When we have logged in via another user (say ec2-user) and then we want to login as the root user, we can run the following command `sudo -i`. (In the AMI instance, we don't have to give any passwords while doing a `sudo -i` and it switches to the `root` user).
 
+The HOME directory for the **root** user is `/root`, whereas the HOME directory for the **ec2-user** is `/home/ec2-user` (thus this seems different than the Ubuntu machine).
+
 ---
