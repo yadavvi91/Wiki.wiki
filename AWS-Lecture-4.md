@@ -14,4 +14,6 @@ When we have logged in via another user (say ec2-user) and then we want to login
 
 The HOME directory for the **root** user is `/root`, whereas the HOME directory for the **ec2-user** is `/home/ec2-user` (thus this seems different than the Ubuntu machine).
 
+To get the IP of the current machine we use - `hostname -i`
+
 ---
