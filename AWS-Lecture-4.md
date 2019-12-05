@@ -1,5 +1,3 @@
-AWS Lecture 4
-
 ### Creating the Windows instance and connecting via a Linux using a RDP connection.
 
 To connect to Windows via Linux, we need a special tool like Remmina Remote Desktop Client which helps with RDP protocol.
@@ -10,3 +8,8 @@ To connect, we have to provide the same private key that we used while creating 
 
 ---
 
+### Linux Command
+
+When we have logged in via another user (say ec2-user) and then we want to login as the root user, we can run the following command `sudo -i`. (In the AMI instance, we don't have to give any passwords while doing a `sudo -i` and it switches to the `root` user).
+
+---
