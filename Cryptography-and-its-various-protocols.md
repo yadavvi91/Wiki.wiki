@@ -67,3 +67,7 @@ This means the protocol version is TLS1.2, Key Exchange - ECDHE, Authentication 
 > Connection Encrypted (TLS_AES_128_GCM_SHA256, 128 bit keys, TLS1.3)
 
 This means that protocol version is TLS1.3, Key Exchange and Authentication are both done by RSA (since nothing is specified (most probably)), Cipher - AES_128_GCM, MAC - SHA256. (However, I am not sure how this deals with "Perfect Forward Secrecy" since only RSA is being used.
+
+---
+---
+
