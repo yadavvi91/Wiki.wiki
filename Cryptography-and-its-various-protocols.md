@@ -38,3 +38,28 @@ TLS uses PKI, whereas keys for PGP use Web of Trust.
 
 ---
 
+TLS Cipher Suite
+
+TLS is not just one type of cryptographic algorithm, it is a suite of them (i.e. a number of them).
+
+The various part of a TLS Cipher Suite can be thought of as - 
+
+1. Protocol - TLS1.3, TLS1.2, TLS1.1, TLS1.0, SSLv3, SSLv2 (These can be thought of as the way messages are exchanged, the type of message (i.e. contract of messages being exchanged), the order etc. etc.)
+2. Key Exchange - DH (Diffie-Helman key exchange) more specifically versions of it like EC-DH-E (Elliptic Curve Diffie-Helman Ephemeral) or ECDHE, RSA (NOTE: These days ECDHE is preferred over simple RSA due to "Perfect Forward Secrecy".
+3. Authentication - RSA, ECDSA (Elliptic Curve DSA)
+4. Cipher - AES with GCM/CBC mode, DES, RC4, RC2 etc. (This is the actual crypto algorithm used to encrypt/decrypt messages)
+5. MAC - SHA (usually 256), MD5 (This is the hashing algorithm to verify the sanctity of the message (i.e. whether the message has been tampered))
+
+---
+---
+
+If we open a TLS certificate of a website, we might see things like -
+>> Connection Encrypted (TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, 128 bit keys, TLS1.2)
+
+This means the protocol version is TLS1.2, Key Exchange - ECDHE, Authentication - RSA, Cipher - AES_128_GCM, MAC - SHA256
+
+---
+
+>> Connection Encrypted (TLS_AES_128_GCM_SHA256, 128 bit keys, TLS1.3)
+
+This means that protocol version is TLS1.2, Key Exchange and Authentication are both done by RSA (since nothing is specified), Cipher - AES_128_GCM, MAC - SHA256. (However, I am not sure how this deals with "Perfect Forward Secrecy" since only RSA is being used.
