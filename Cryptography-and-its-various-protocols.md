@@ -45,6 +45,7 @@ TLS uses PKI, whereas keys for PGP use Web of Trust.
 TLS Cipher Suite
 
 TLS is not just one type of cryptographic algorithm, it is a suite of them (i.e. a number of them).
+A more detailed description is in this video - [What is a TLS Cipher Suite](https://www.youtube.com/watch?v=ZM3tXhPV8v0)
 
 The various part of a TLS Cipher Suite can be thought of as - 
 
