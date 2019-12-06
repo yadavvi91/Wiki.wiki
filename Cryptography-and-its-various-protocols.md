@@ -4,7 +4,7 @@ SSH is a whole different beast in and of itself.
 
 ---
 
-TLS uses both Diffie-Helman key exchange and other things symmetric cryptography. There is more description about TLS in these MSDN blogs Crypto Primer [Part I](https://blogs.msdn.microsoft.com/plankytronixx/2010/10/22/crypto-primer-understanding-encryption-publicprivate-key-signatures-and-certificates/), [Part II](https://blogs.msdn.microsoft.com/plankytronixx/2010/10/28/crypto-primer-how-does-ssl-work/)
+TLS uses both Diffie-Hellman key exchange and other things symmetric cryptography. There is more description about TLS in these MSDN blogs Crypto Primer [Part I](https://blogs.msdn.microsoft.com/plankytronixx/2010/10/22/crypto-primer-understanding-encryption-publicprivate-key-signatures-and-certificates/), [Part II](https://blogs.msdn.microsoft.com/plankytronixx/2010/10/28/crypto-primer-how-does-ssl-work/)
 
 ---
 
@@ -24,7 +24,7 @@ However, the trio of Diffie, Hellman and Merkle weren't able to come up with the
 
 (**NOTE:** Public Key cryptography was independently developed by British Intelligence agency GCHQ, however, this wasn't made public till 1997)
 
-(**NOTE:** In TLS/SSL we use both Diffie-Helman key exchange and RSA (asymmetric cryptography), why? - [for forward secrecy, read more here](https://crypto.stackexchange.com/questions/31291/why-use-diffie-hellman-key-exchange-over-rsa-or-any-public-key-encryption))
+(**NOTE:** In TLS/SSL we use both Diffie-Hellman key exchange and RSA (asymmetric cryptography), why? - [for forward secrecy, read more here](https://crypto.stackexchange.com/questions/31291/why-use-diffie-hellman-key-exchange-over-rsa-or-any-public-key-encryption))
 
 (**NOTE:** Algorithms were discovered before they were classified as "Symmetric" or "Assymetric", the names were retroactive)
 
@@ -49,7 +49,7 @@ TLS is not just one type of cryptographic algorithm, it is a suite of them (i.e.
 The various part of a TLS Cipher Suite can be thought of as - 
 
 1. Protocol - TLS1.3, TLS1.2, TLS1.1, TLS1.0, SSLv3, SSLv2 (These can be thought of as the way messages are exchanged, the type of message (i.e. contract of messages being exchanged), the order etc. etc.)
-2. Key Exchange - DH (Diffie-Helman key exchange) more specifically versions of it like EC-DH-E (Elliptic Curve Diffie-Helman Ephemeral) or ECDHE, RSA (NOTE: These days ECDHE is preferred over simple RSA due to "Perfect Forward Secrecy".
+2. Key Exchange - DH (Diffie-Hellman key exchange) more specifically versions of it like EC-DH-E (Elliptic Curve Diffie-Hellman Ephemeral) or ECDHE, RSA (NOTE: These days ECDHE is preferred over simple RSA due to "Perfect Forward Secrecy".
 3. Authentication - RSA, ECDSA (Elliptic Curve DSA)
 4. Cipher - AES with GCM/CBC mode, DES, RC4, RC2 etc. (This is the actual crypto algorithm used to encrypt/decrypt messages)
 5. MAC - SHA (usually 256), MD5 (This is the hashing algorithm to verify the sanctity of the message (i.e. whether the message has been tampered))
