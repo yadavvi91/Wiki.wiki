@@ -26,6 +26,8 @@ However, the trio of Diffie, Hellman and Merkle weren't able to come up with the
 
 (**NOTE:** In TLS/SSL we use both Diffie-Helman key exchange and RSA (asymmetric cryptography), why? - [for forward secrecy, read more here](https://crypto.stackexchange.com/questions/31291/why-use-diffie-hellman-key-exchange-over-rsa-or-any-public-key-encryption))
 
+(**NOTE:** Algorithms were discovered before they were classified as "Symmetric" or "Assymetric", the names were retroactive)
+
 ---
 
 PGP is its own world, SSH is used for remote sessions and OpenSSL is used for TLS/SSL encryption i.e. HTTPS for websites.
@@ -37,6 +39,8 @@ There are two different ways in which the public keys are available - [Public Ke
 TLS uses PKI, whereas keys for PGP use Web of Trust.
 
 ---
+---
+
 
 TLS Cipher Suite
 
@@ -51,15 +55,14 @@ The various part of a TLS Cipher Suite can be thought of as -
 5. MAC - SHA (usually 256), MD5 (This is the hashing algorithm to verify the sanctity of the message (i.e. whether the message has been tampered))
 
 ---
----
 
 If we open a TLS certificate of a website, we might see things like -
->> Connection Encrypted (TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, 128 bit keys, TLS1.2)
+> Connection Encrypted (TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, 128 bit keys, TLS1.2)
 
 This means the protocol version is TLS1.2, Key Exchange - ECDHE, Authentication - RSA, Cipher - AES_128_GCM, MAC - SHA256
 
 ---
 
->> Connection Encrypted (TLS_AES_128_GCM_SHA256, 128 bit keys, TLS1.3)
+> Connection Encrypted (TLS_AES_128_GCM_SHA256, 128 bit keys, TLS1.3)
 
 This means that protocol version is TLS1.2, Key Exchange and Authentication are both done by RSA (since nothing is specified), Cipher - AES_128_GCM, MAC - SHA256. (However, I am not sure how this deals with "Perfect Forward Secrecy" since only RSA is being used.
