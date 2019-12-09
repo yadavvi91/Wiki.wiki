@@ -38,6 +38,8 @@ Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3
 **NOTE:** We don't use `Basic Authentication` when there is a user login involved because it shows a very ugly screen like this (it is usually used when we want to authenticate an API endpoint over TLS) -
 ![Basic Auth](https://www.acunetix.com/wp-content/uploads/2016/08/image01.png)
 
+**NOTE:** There is also something known as `.htaccess/.htpasswd` which also uses Basic Auth. Read more here - [Setup HTTP Basic Auth on Nginx](https://www.acunetix.com/blog/articles/http-authentication-basic-authentication-nginx/)
+
 ---
 
 Mobile API security - 
