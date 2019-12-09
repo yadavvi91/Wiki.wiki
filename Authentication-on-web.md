@@ -35,6 +35,11 @@ Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3
 
 ---
 
+**NOTE:** We don't use `Basic Authentication` when there is a user login involved because it shows a very ugly screen like this (it is usually used when we want to authenticate an API endpoint over TLS) -
+![Basic Auth](https://www.acunetix.com/wp-content/uploads/2016/08/image01.png)
+
+---
+
 Mobile API security - 
 * https://mobile-security.gitbook.io/mobile-security-testing-guide/0x04e-testing-authentication-and-session-management
 * https://stormpath.com/blog/the-ultimate-guide-to-mobile-api-security
