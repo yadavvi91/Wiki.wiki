@@ -13,3 +13,10 @@ After this we can install the `httpd` server. The Linux AMI uses `yum` for insta
 
 ----
 
+Sometimes we want `httpd` to start when the EC2 instance restarts, we have to use the command `chkconfig` to make it start always along with the machine reboot.
+
+[ec2-user@ip-172-31-18-22 ~]$ sudo chkconfig httpd on
+[ec2-user@ip-172-31-18-22 ~]$ sudo service httpd start
+Starting httpd:                                            [  OK  ]
+
+---
