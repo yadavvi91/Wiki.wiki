@@ -36,3 +36,11 @@ NOTE: Private IP is static, public IP keeps on changing.
 We are assigning a fixed public IP to our instance so that when the EC2 instance is restarted (i.e. stopped/started), the public IP remains the same.
 
 In the **Allocate screen**, we will be asked the EC2 instance to be associated with this Elastic IP, at the same time it will also ask for the private IP of that instance. Once this is done, we can go to the EC2 instance screen and see that we see this Allocated IP as the public IP of the instance.
+
+**NOTE:** While using elastic IP address, first disassociate the elastic IP with the instance and then release the elastic IP.
+
+**NOTE:** Everyday, we will have to terminate the instance and release the Elastic IP address.
+
+**NOTE:** Any website domain needs a static IP address. That is one usecase. Another usecase is that the client needs to copy files from some another server. Everytime we cannot use the changing instance names. So we can give the client the fixed public IP (Elastic IP) using which they can connect to machines.
+
+---
