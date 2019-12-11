@@ -23,4 +23,6 @@ Starting httpd:                                            [  OK  ]
 
 **NOTE:** `chkconfig` is a CentOS/RedHat command.
 
+For Ubuntu read this - https://stackoverflow.com/a/34932580
+
 ---
