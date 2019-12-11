@@ -20,4 +20,7 @@ Sometimes we want `httpd` to start when the EC2 instance restarts, we have to us
 [ec2-user@ip-172-31-18-22 ~]$ sudo service httpd start
 Starting httpd:                                            [  OK  ]
 ```
+
+**NOTE:** `chkconfig` is a CentOS/RedHat command.
+
 ---
