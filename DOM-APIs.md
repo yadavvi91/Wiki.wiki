@@ -78,5 +78,5 @@ Note that these methods are not just for the Document object but for every Node 
 
 #### Other helpful things
 
-* Getting the parent - Node.parentNode(), Node.parentElement()
-* Getting the children - Node.hasChildNodes(), Node.childNodes, Node.firstElementChild, Node.lastElementChild
+* Getting the parent - `Node.parentNode()`, `Node.parentElement()`
+* Getting the children - `Node.hasChildNodes()`, `Node.childNodes`, `Node.firstElementChild`, `Node.lastElementChild`
