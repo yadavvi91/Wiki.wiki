@@ -26,3 +26,13 @@ Starting httpd:                                            [  OK  ]
 For Ubuntu read this - https://stackoverflow.com/a/34932580
 
 ---
+
+Create Elastic IP
+
+> Elastic IP (Similar to Instance on the left hand side) -> Allocate Elastic IP Address -> Allocate
+
+NOTE: Private IP is static, public IP keeps on changing.
+
+We are assigning a fixed public IP to our instance so that when the EC2 instance is restarted (i.e. stopped/started), the public IP remains the same.
+
+In the **Allocate screen**, we will be asked the EC2 instance to be associated with this Elastic IP, at the same time it will also ask for the private IP of that instance. Once this is done, we can go to the EC2 instance screen and see that we see this Allocated IP as the public IP of the instance.
