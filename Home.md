@@ -12,3 +12,7 @@ Welcome to the Wiki wiki!
  * [[AWS Lecture 7|AWS-Lecture-7]]
 
 [[Server Deployment and Terminologies|Server-Deployment-and-Terminologies]]
+
+[[Servlet APIs in Java|Servlet-APIs-in-Java]]
+
+[[DOM APIs|DOM-APIs]]
