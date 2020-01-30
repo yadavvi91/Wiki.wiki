@@ -25,5 +25,11 @@ Monitoring - CloudWatchFullAccess
 
 Then we can assign users 1, 2 a part of Developer group and then assign more policy to individual users like S3ReadOnly to users 1, 2. We can do the same things for other users as well.
 
- 
+
+**NOTE:** When we create a user and assign it to a group, we get a **Access Key ID** and **Secret Access Key**. We should download this, if we don't we will not be able to access the AWS Services for this user.
+
+**NOTE:** This is different from private-public key used for SSH access.
+
+-----
+
 
