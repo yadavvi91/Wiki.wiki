@@ -39,7 +39,7 @@ Now, every the first 512 from 10.0.0.0 can be written as
 ```
 
 The second one is 
-Now, every the second 512 from 10.0.1.255 can be written as
+Now, the second 512 is from and can be written as
 ```
       10.       0.       1.     255
 00000110.00000000.00000001.11111111
