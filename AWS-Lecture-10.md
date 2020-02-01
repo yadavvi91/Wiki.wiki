@@ -12,4 +12,4 @@ which becomes -
                      16384 8192 4096 2048 1024 512 256 128 64 32 16 8 4 2
 ```
 
-(NOTE: Always consider every position as 2^x+1 (because say for 0th location 0,1 will form 2 cases)
+NOTE: Always consider every position as 2^x+1 (because say for 0th location 0,1 will form 2 cases)
