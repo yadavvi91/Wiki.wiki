@@ -29,7 +29,7 @@ The initial and final IPs can be written as -
 00000110.00000000.00111111.11111111
 ```
 
-Now, every the first 512 from 10.0.0.0 can be written as
+Now, every the first 512 from 10.0.0.0 can be written as (CIDR value can be written - 10.0.0.0/23)
 ```
       10.       0.       0.       0
 00000110.00000000.00000000.00000000
@@ -38,7 +38,7 @@ Now, every the first 512 from 10.0.0.0 can be written as
 00000110.00000000.00000001.11111111
 ```
 
-Now, the second 512 is from and can be written as
+Now, the second 512 is from and can be written as (CIDR value can be written - 10.0.2.0/23)
 ```
       10.       0.       2.       0
 00000110.00000000.00000000.00000000
@@ -47,7 +47,7 @@ Now, the second 512 is from and can be written as
 00000110.00000000.00000011.11111111
 ```
 
-The third 512 is from and can be written as
+The third 512 is from and can be written as (CIDR value can be written - 10.0.4.0/23)
 ```
       10.       0.       4.       0
 00000110.00000000.00000000.00000000
