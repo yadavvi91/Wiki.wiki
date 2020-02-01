@@ -38,7 +38,6 @@ Now, every the first 512 from 10.0.0.0 can be written as
 00000110.00000000.00000001.11111111
 ```
 
-The second one is 
 Now, the second 512 is from and can be written as
 ```
       10.       0.       2.       0
@@ -48,8 +47,7 @@ Now, the second 512 is from and can be written as
 00000110.00000000.00000011.11111111
 ```
 
-The third one is 
-Now, the second 512 is from and can be written as
+The third 512 is from and can be written as
 ```
       10.       0.       4.       0
 00000110.00000000.00000000.00000000
