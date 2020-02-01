@@ -18,7 +18,7 @@ Always start with `10.0.0.0` and add 16K i.e. 16384 i.e. 2^14 to it to get the f
 
 So, now since we have range from `10.0.0.0` to `10.0.63.255` and we want batches of 512 each, we can have the last 9 bits as 0 to 1 (i.e. everything in range i.e. 0 to 511 since 2^9 = 512) and increment the remaining beginning digits from 0 to 1 (while respecting `10.0.0.0` and `10.0.63.255`)
 
-The initial and final IPs can be written as - (CIDR value can be written - 10.0.0.0/14)
+The initial and final IPs can be written as - (CIDR value can be written - 10.0.0.0/18 - note that the 18 is the initial bits and not the 16k i.e. last ones)
 ```
 10.0.0.1
       10.       0.       0.       0
