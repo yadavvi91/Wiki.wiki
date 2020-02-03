@@ -33,3 +33,35 @@ Starting httpd:                                            [  OK  ]
 ```
 
 Now we can see whatever is there in index.html
+
+Now, download a free HTML template website from https://www.free-css.com/free-css-templates/page250/onnext and copy the contents to /var/www/html. When we restart the service, it will show the css template website.
+
+```bash
+[root@ip-172-31-17-160 www]# mkdir website
+[root@ip-172-31-17-160 www]# cd website/
+[root@ip-172-31-17-160 website]# ls
+[root@ip-172-31-17-160 website]# wget https://www.free-css.com/free-css-templates/page250/onnext
+--2020-02-03 02:49:22--  https://www.free-css.com/free-css-templates/page250/onnext
+.....
+[root@ip-172-31-17-160 website]# unzip onnext.zip 
+Archive:  onnext.zip
+   creating: onnext/
+   creating: onnext/css/
+  inflating: onnext/css/animate.css  
+.....
+[root@ip-172-31-17-160 website]# ls
+onnext  onnext.zip
+[root@ip-172-31-17-160 website]# cd onnext
+[root@ip-172-31-17-160 onnext]# ls
+css  fonts  images  index.html  js  mail  style.css  uploads
+[root@ip-172-31-17-160 onnext]# cd ../../
+[root@ip-172-31-17-160 www]# ls
+cgi-bin  error  html  icons  website
+
+[root@ip-172-31-17-160 www]# cp -R website/onnext/* html/
+cp: overwrite ‘html/index.html’? y
+[root@ip-172-31-17-160 www]# service httpd restart
+Stopping httpd:                                            [  OK  ]
+Starting httpd:                                            [  OK  ]
+[root@ip-172-31-17-160 www]# 
+```
