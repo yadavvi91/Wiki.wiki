@@ -4,3 +4,4 @@ NOTE: When a VPC is created it DOES NOT create a internet gateway or subnet by d
 
 When we create a subnet, it asks for a VPC and CIDR range within the range of the VPC CIDR. By default this subnet is connected to the default route table (which is created when we create the VPC).
 
+Route tables can be thought of as NAT and Internet Gateway as 1 public IP that we have.
