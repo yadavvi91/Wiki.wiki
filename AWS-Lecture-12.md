@@ -14,3 +14,8 @@ When a subnet is created, it is by default associated to the default route table
 
 -----
 
+Copy the key file from the local machine to the remote machine (one with internet access) so that we can access another remote machine (the private one). We can use this command -
+
+```bash
+rsync -Pav -e "ssh -i $HOME/.ssh/somekey" username@hostname:/from/dir/ /to/dir/
+```
