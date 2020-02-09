@@ -12,6 +12,9 @@ Welcome to the Wiki wiki!
  * [[AWS Lecture 7|AWS-Lecture-7]]
  * [[AWS Lecture 8|AWS-Lecture-8]]
  * [[AWS Lecture 9|AWS-Lecture-9]]
+ * [[AWS Lecture 10|AWS-Lecture-10]]
+ * [[AWS Lecture 11|AWS-Lecture-11]]
+ * [[AWS Lecture 12|AWS-Lecture-12]]
 
 [[Server Deployment and Terminologies|Server-Deployment-and-Terminologies]]
 
