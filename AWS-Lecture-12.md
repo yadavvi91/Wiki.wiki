@@ -19,3 +19,9 @@ Copy the key file from the local machine to the remote machine (one with interne
 ```bash
 rsync -Pav -e "ssh -i $HOME/.ssh/somekey" username@hostname:/from/dir/ /to/dir/
 ```
+
+-----
+
+When we created 3 VPCs, why did we give different IP ranges?
+For e.g.: 1 VPC - 10.0.0.0/18 (2 subnets - 10.0.0.0/23, 10.0.2.0/23), 2nd VPC - 192.0.0.0/18 (2 subnets - 192.0.0.0/23, 192.0.2.0/23) and 3rd VPC - 172.0.0.0/18 (2 subnets - 172.0.0.0/23, 172.0.2.0/23)
+Why did we need 3 different IP ranges? because suppose we want to connect 2 VPCs - VPC1, VPC2 - if both of them had the same IP range, then suppose 1 EC2 in VPC1 has IP 10.0.0.101, and 1 EC2 in VPC2 has IP 10.0.0.101; when both the networks are joined, how will we distinguish between the two.
