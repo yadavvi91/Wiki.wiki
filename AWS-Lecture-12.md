@@ -9,5 +9,8 @@ When we create a subnet, it asks for a VPC and CIDR range within the range of th
 Route tables can be thought of as NAT and Internet Gateway as 1 public IP that we have.
 
 When we create a IGW, it is not attached to a VPC, we have to right click and assign it to a correct VPC.
+
+When a subnet is created, it is by default associated to the default route table that is created when a VPC is created. We should now connect one of the two subnets to a private route table (i.e. one which is not connected to the internet)
+
 -----
 
