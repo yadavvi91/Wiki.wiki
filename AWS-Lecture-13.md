@@ -12,4 +12,10 @@ Now, we right click on the running instance and say "Image > Create Image"; this
 
 **NOTE:** Port adding is infra level. OS and installed software is OS level. Infra level things aren't available in the AMI instances that we create.
 
+-------------
 
+#### Load Balancers
+
+Load Balancers support both Application layer and Transport layer (of the OSI layer)
+
+Basic supports both types of layer.Advanced is of type Application and Network (for transport layer).
