@@ -1,4 +1,4 @@
-Creating our own AMI image type
+#### Creating our own AMI image type
 
 We create an instance (free tier) with Amazon AMI and then install `httpd` and make it start on bootup like so -
 ```bash
