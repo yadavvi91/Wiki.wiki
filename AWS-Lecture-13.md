@@ -18,4 +18,4 @@ Now, we right click on the running instance and say "Image > Create Image"; this
 
 Load Balancers support both Application layer and Transport layer (of the OSI layer)
 
-Basic supports both types of layer.Advanced is of type Application and Network (for transport layer).
+Basic supports both types of layer. Advanced is of type Application and Network (for transport layer).
