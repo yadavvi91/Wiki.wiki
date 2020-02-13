@@ -19,3 +19,11 @@ Now, we right click on the running instance and say "Image > Create Image"; this
 Load Balancers support both Application layer and Transport layer (of the OSI layer)
 
 Basic supports both types of layer. Advanced is of type Application and Network (for transport layer).
+
+-------------
+
+#### What is the difference between using an Apache HTTPD as a load balancer for a number of instances of Tomcat Containers running AND something like an EC2 load balancer?
+
+An EC2 load balancer can be both on Transport as well as Application layer. Whereas an Apache HTTPD server (acting as a load balancer) acts on the Application layer (since it gets HTTP traffic and then routes it to different Tomcat instances).
+
+Plus, an Apache HTTPD server is a whole server in itself, it will need things like storage etc. (i.e. more resources) as compared to an EC2 load balancer (which can be either hardware based or something software based like Linux Virtual Server)
