@@ -10,6 +10,8 @@ We create an instance (free tier) with Amazon AMI and then install `httpd` and m
 
 Now, we right click on the running instance and say "Image > Create Image"; this will create a new AMI which will have the basic Amazon AMI plus `httpd` that we installed (and a simple html page that we created). However, we will still have to specify the `HTTP 80` port. 
 
+**NOTE:** If we do not do `chkconfig httpd on`, in all the instances that we have created, the `service httpd status` will not be running, we will have to go manually and start the instances.
+
 **NOTE:** Port adding is infra level. OS and installed software is OS level. Infra level things aren't available in the AMI instances that we create.
 
 -------------
