@@ -49,3 +49,13 @@ Could not retrieve mirrorlist http://repo.us-east-2.amazonaws.com/latest/main/mi
 http://packages.us-east-1.amazonaws.com/2018.03/main/c31535f74c6e/x86_64/repodata/repomd.xml?instance_id=i-0c6199d671f7369ef&region=us-east-2: [Errno 12] Timeout on http://packages.us-east-1.amazonaws.com/2018.03/main/c31535f74c6e/x86_64/repodata/repomd.xml?instance_id=i-0c6199d671f7369ef&region=us-east-2: (28, 'Connection timed out after 5001 milliseconds')
 Trying other mirror.
 ```
+
+-----
+
+If we are try to connect from `(VPC1) EC2-public <publicIP>` to `(VPC2) EC2-public <publicIP>` then it works (since it goes via the public internet connection).
+
+However, if we try to connect from `(VPC1) EC2-public <publicIP>` to `(VPC2) EC2-public <privateIP>` OR any other things like - `(VPC1) EC2-public <publicIP>` to `(VPC2) EC2-private <publicIP>` (or any other combinations), it will fail.
+
+-----
+
+
