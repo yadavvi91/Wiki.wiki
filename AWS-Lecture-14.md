@@ -59,3 +59,38 @@ However, if we try to connect from `(VPC1) EC2-public <publicIP>` to `(VPC2) EC2
 -----
 
 
+After we have created the VPC Peering connections, we have to go and edit the routes and add paths(CIDR ranges) for other VPCs.
+
+For e.g.: say we created 3 VPCs, 2 Route Tables for each (2 Subnets for each etc. etc.), we have to go and edit every route table to add the CIDR ranges of the other VPCs.
+
+# Say the IP ranges are as follows -
+```
+VPC1 - 10.0.0.0/16
+VPC2 - 192.168.0.0/16
+VPC3 - 172.0.0.0/16
+```
+
+
+These are the route tables for VPCs -
+```
+VPC1 - RT1-public, RT1-private
+VPC2 - RT2-public, RT2-private
+VPC3 - RT3-public, RT3-private
+```
+
+
+Now, the RT1-public will have the following CIDR ranges
+
+```bash
+RT1-public
+10.0.0.0/16
+0.0.0.0/0 (Since this is connected to the internet)
+```
+We will have to add the other CIDR ranges
+```bash
+192.168.0.0/16
+172.168.0.0/16
+```
+to both RT1-public and RT1-private if we want to SSH into the machines for the other VPCs.
+
+Similarly, we will have to add the CIDR ranges of `<VPC1 and VPC3 to VPC2>` and `<VPC1 and VPC2 to VPC3>`.
