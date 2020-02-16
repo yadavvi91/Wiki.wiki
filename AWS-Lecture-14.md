@@ -94,4 +94,4 @@ We will have to add the other CIDR ranges
 ```
 to both RT1-public and RT1-private if we want to SSH into the machines for the other VPCs.
 
-Similarly, we will have to add the CIDR ranges of `<VPC1 and VPC3 to VPC2>` and `<VPC1 and VPC2 to VPC3>`.
+Similarly, we will have to add the CIDR ranges of `<VPC1 and VPC3 to VPC2>` and `<VPC1 and VPC2 to VPC3>` of their respective route tables.
