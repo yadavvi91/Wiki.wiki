@@ -64,6 +64,7 @@ After we have created the VPC Peering connections, we have to go and edit the ro
 For e.g.: say we created 3 VPCs, 2 Route Tables for each (2 Subnets for each etc. etc.), we have to go and edit every route table to add the CIDR ranges of the other VPCs.
 
 # Say the IP ranges are as follows -
+
 ```
 VPC1 - 10.0.0.0/16
 VPC2 - 192.168.0.0/16
