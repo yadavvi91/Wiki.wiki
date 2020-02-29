@@ -15,5 +15,7 @@ Types of access for accessing objects -
 
 We can create bucket policy by clicking on policy generator.
 
+----
+
 Everything in AWS has an ARN (Amazon Resource Number) which we can use to uniquely identify the resource, be it a bucket, an IAM user or anything else. This IAM ARN number we can use to give specific access to a bucket to the specific user.
 
