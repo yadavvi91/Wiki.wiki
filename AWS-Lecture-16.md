@@ -11,4 +11,6 @@ Types of access for accessing objects -
 * Standard IA
 * Intelligent Teering
 * One Zone IA
+* Glacier
+
 
