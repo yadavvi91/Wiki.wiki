@@ -6,3 +6,9 @@ Service level logging for log of every bucket access. Object level logging for l
 
 **NOTE:** EFS is like NFS (can be only done via EC2 instance), where S3 can be accessed by APIs (i.e. HTTP protocol via browser or other applications).
 
+Types of access for accessing objects -
+* Standard
+* Standard IA
+* Intelligent Teering
+* One Zone IA
+
