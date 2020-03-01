@@ -25,3 +25,5 @@ Elastic Beanstalk
 ```
 
 This is how Elastic Beanstalk runs. It creates a Security Group, Elastic IP, EC2 instance, URLs etc. etc.
+
+By default it creates a `T2-micro` instance.
